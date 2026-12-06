@@ -2,7 +2,7 @@
 
 ECE 5415 – Applied DSP & Communications, Cornell Tech, Fall 2026. Jerry Lee.
 
-This notebook compares time-domain, frequency-domain, and combined features for walking activity classification using random forests. AI has been used to help out throughout this project including assistance with Python code refining, debugging, making sure DSP implementation was used correctly, visualization, interpretation of experimental results, and also technical documentation.
+This notebook compares time-domain, frequency-domain, and combined features for walking activity classification using random forests. AI has been used to help out throughout this project including assistance with Python code refining, debugging, making sure DSP implementation was used correctly, visualization, interpretation of experimental results, and also technical documentation. Jerry was able to apply what the AI was able to analyze through the code and apply his best understanding of the data analysis in the paper.
 
 ## Run the experiment
 
