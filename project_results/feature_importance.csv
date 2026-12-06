@@ -1,0 +1,28 @@
+Feature,Importance,Domain
+RMS X,0.16547969313371635,Time Domain
+STD X,0.14558855229878911,Time Domain
+Energy 6-25 Hz Z,0.08584009687987225,Frequency Domain
+Centroid Z,0.08282983472313195,Frequency Domain
+Centroid Y,0.0420195365005075,Frequency Domain
+Energy 0-1 Hz X,0.04175962332621237,Frequency Domain
+Energy 6-25 Hz X,0.04141817869007174,Frequency Domain
+Centroid X,0.03852552502040698,Frequency Domain
+Energy 1-3 Hz Z,0.03339355435879027,Frequency Domain
+Energy 3-6 Hz Y,0.03260715468262312,Frequency Domain
+Energy 3-6 Hz Z,0.0291107444498272,Frequency Domain
+Energy 1-3 Hz Y,0.02613662994681471,Frequency Domain
+Energy 0-1 Hz Y,0.025558997903851167,Frequency Domain
+Energy 1-3 Hz X,0.02327117721550397,Frequency Domain
+Energy 6-25 Hz Y,0.021997130200777856,Frequency Domain
+Energy 0-1 Hz Z,0.02024024040976719,Frequency Domain
+Dominant Freq Y,0.019281307828274502,Frequency Domain
+Energy 3-6 Hz X,0.019169377564470926,Frequency Domain
+RMS Y,0.016019497229011963,Time Domain
+STD Y,0.015725084473012855,Time Domain
+RMS Z,0.01543667780135582,Time Domain
+STD Z,0.014391488987927421,Time Domain
+Dominant Freq Z,0.009981688903517307,Frequency Domain
+Dominant Freq X,0.008897621351692076,Frequency Domain
+Mean X,0.008838909379488192,Time Domain
+Mean Z,0.008469834512794715,Time Domain
+Mean Y,0.008011842227790559,Time Domain

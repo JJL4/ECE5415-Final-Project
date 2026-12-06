@@ -1,0 +1,4 @@
+Pipeline,Number of Features,Accuracy (%),Macro-F1 (%)
+Time Domain,9,58.038932948810384,59.14098021351831
+Frequency Domain,18,78.15428983417448,77.79454643463133
+Time + Frequency Domain,27,86.87815428983417,86.53334702075985

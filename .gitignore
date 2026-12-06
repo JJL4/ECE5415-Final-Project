@@ -1,0 +1,22 @@
+# Dataset files
+UCI HAR Dataset/
+UCI HAR Dataset.zip
+UCI HAR Dataset.names
+human+activity+recognition+using+smartphones.zip
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Operating system files
+__MACOSX/
+.DS_Store
+Thumbs.db
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables
+.env
